@@ -14,29 +14,25 @@ class ProdutoSeeder extends Seeder
     public function run(): void
     {
         Produto::create([
-
-        'nome' => 'Notebook', 
-        'preco' => 6000.50,
-        'quantidade' => 12,
+            'nome' => 'Notebook',
+            'preco' => 6000.50,
+            'quantidade' => 12,
+            'categoria_id' => 1,
         ]);
-
-
-
-         Produto::create([
-
-        'nome' => 'Sabão Crá-Crá', 
-        'preco' => 666.69,
-        'quantidade' => 13,
-        ]);
-
 
         Produto::create([
-        
-        'nome' => 'Lajota',
-        'preco' => 63.00,
-        'quantidade' => 40,
+            'nome' => 'Pizza',
+            'preco' => 47.50,
+            'quantidade' => 25,
+            'categoria_id' => 2,
         ]);
 
+        Produto::create([
+            'nome' => 'Lajota',
+            'preco' => 21.90,
+            'quantidade' => 11,
+            'categoria_id' => 2,
+        ]);
 
 
     }
